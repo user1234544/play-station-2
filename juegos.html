@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  </head>
+  <body> 
+        <nav class="topnav">
+        <a href="index.html">Play Station 2</a>
+        <a href="juegos.html">Juegos más vendidos</a>
+        <a href="consolas.html">Sigue siendo unas de las consolas más vendidas</a>
+      </nav>
+    <header>
+      <div class="texto-header">
+        <h1> Juegos más vendidos</h1>
+        <hr style="width: 50%;">
+        <h4></h4>
+      </div>
+
+    </header>
+    <section>
+      <p id="fecha"></p>
+    <h2>¿Juegos más vendidos de la Play Station 2? </h2>
+    <p> Los 10 juegos mas vendidos de la Play Station 2 son estos Grand Theft Auto San Andreas con 17 millones de unidades vendidas , Gran Turismo 3 A-Spec con 14 millones casi 15 millones de unidades vendidas , Gran Turismo 4 con 11 millones casi 12 millones de unidades de unidades vendidas , Grand Theft Auto Vice City con 9 millones casi 10 millones de unidades vendidas , Final Fantasy X con 8 millones casi 9 millones de unidades vendidas , Grand Theft Auto III con 8 millones de unidades vendidas , Metal Gear Solid 2 Sons of Liberty con 7 millones de unidades vendidas , Tekken 5 con 6 millones de unidades vendidas , Final Fantasy XII con 6 millones vendidas , Kingdom Hearts con 5.9 millones de unidades vendidas.
+    </p>
+    </section>
+    <script>
+const opciones = { year: "numeric", month: "long", day: "numeric" };
+      document.getElementById("fecha").innerHTML =
+        new Date().toLocaleDateString("es-ES", opciones);
+
+    </script>
+  </body>
+  
+</html>

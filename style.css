@@ -1,0 +1,53 @@
+body {
+  background: white;
+}
+p {
+  color: black;
+}
+h1 {
+  font-weight: bold;
+}
+.topnav{
+  position:relative;
+  display:flex;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: center;
+  background-color: #333;
+
+}
+
+.topnav a{
+  color:white;
+  padding: 12px;
+  text-decoration: none; 
+  opacity: 0.6;
+}
+.topnav a:hover{
+  opacity: 1;
+  color:white;
+}
+header {
+  background-image: 
+    url(https://fotografias-neox.atresmedia.com/clipping/cmsimages02/2018/07/19/DA50180D-AEAB-4F59-84B5-51B58CDC3F10/98.jpg?crop=1920,1080,x0,y0&width=1900&height=1069&optimize=high&format=webply);
+  height: 50vh;
+  background-size:cover;  
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items:center;
+  text-align: center;
+  position: relative;
+}
+.texto-header{
+  position: absolute;
+  color:white;
+  background-color:rgba(0,0,0,0.4);
+  padding:3%;
+}
+img{
+  display: block;
+  
+  margin: auto;
+}
